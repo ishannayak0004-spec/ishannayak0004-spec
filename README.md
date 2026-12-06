@@ -1,8 +1,5 @@
 <p align="center">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/pacman-hero-dark.svg">
-  <img alt="Ishan Nayak’s animated contribution maze" src="./assets/pacman-hero-light.svg" width="100%">
-</picture>
+  <img alt="Ishan Nayak’s animated contribution maze" src="./assets/pacman-hero-dark.svg" width="100%">
 </p>
 
 # Ishan Nayak
@@ -22,17 +19,11 @@ B.Tech CSE (AI & ML) · Lovely Professional University
 [LinkedIn](https://www.linkedin.com/in/ishan-nayak-556a09398) · [Email](mailto:ishannayak0004@gmail.com)
 
 <p align="center">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/pacman-score-dark.svg">
-  <img alt="Project ghosts and GitHub activity scores" src="./assets/pacman-score-light.svg" width="100%">
-</picture>
+  <img alt="Project ghosts and GitHub activity scores" src="./assets/pacman-score-dark.svg" width="100%">
 </p>
 
 <p align="center">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/pacman-end-dark.svg">
-  <img alt="Thanks for playing!" src="./assets/pacman-end-light.svg" width="100%">
-</picture>
+  <img alt="Thanks for playing!" src="./assets/pacman-end-dark.svg" width="100%">
 </p>
 
 [Pacman template by Dr-At0mic](https://github.com/Dr-At0mic/README-Templates)
