@@ -1,8 +1,29 @@
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/departures-board-dark.svg">
+  <img alt="Ishan Nayak · FlightSense AI and Handwritten Digit Recognition · Now boarding LPU Maps AI" src="./assets/departures-board-light.svg" width="100%">
+</picture>
+</p>
+
+# Ishan Nayak
+
+B.Tech CSE (AI & ML) · Lovely Professional University
+
+## Departures
+
+- `IN101` [FlightSense-AI](https://github.com/ishannayak0004-spec/FlightSense-AI)
+- `IN102` [Handwritten-Digit-Recognition](https://github.com/ishannayak0004-spec/Handwritten-Digit-Recognition)
+
+**Now boarding** · LPU Maps AI, a campus navigation project.
+
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/departures-timetable-dark.svg">
+  <img alt="GitHub contribution timetable for the past year" src="./assets/departures-timetable-light.svg" width="100%">
+</picture>
+</p>
+
 <div align="center">
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=300&color=0:2E1065,30:5B21B6,70:7C3AED,100:2563EB&text=ISHAN%20NAYAK&fontSize=52&fontColor=FFFFFF&fontAlignY=38&desc=Artificial%20Intelligence%20%7C%20Machine%20Learning%20Engineer&descAlignY=58&animation=fadeIn"/>
-
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&duration=3500&pause=800&color=8B5CF6&center=true&vCenter=true&width=900&lines=Artificial+Intelligence+Engineer;Machine+Learning+Enthusiast;Deep+Learning+%7C+Computer+Vision;Large+Language+Models+(LLMs);Building+Production-Ready+AI+Systems;Always+Learning+%F0%9F%9A%80)](https://git.io/typing-svg)
 
 <p>
 
@@ -1115,8 +1136,13 @@ currently:
 
 ### ⭐ If you like my work, consider following my GitHub profile.
 
-<img src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=180&color=0:2E1065,30:5B21B6,70:7C3AED,100:2563EB"/>
-
 </div>
 
----
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/departures-final-dark.svg">
+  <img alt="Thanks for flying with me" src="./assets/departures-final-light.svg" width="100%">
+</picture>
+</p>
+
+[Departures artwork by Dr-At0mic](https://github.com/Dr-At0mic/README-Templates)
