@@ -25,5 +25,3 @@ B.Tech CSE (AI & ML) · Lovely Professional University
 <p align="center">
   <img alt="Thanks for playing!" src="./assets/pacman-end-dark.svg" width="100%">
 </p>
-
-[Pacman template by Dr-At0mic](https://github.com/Dr-At0mic/README-Templates)
